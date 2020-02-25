@@ -42,7 +42,7 @@ Some available calls to the Socket.io server
   - updates all users that user has left (general)
   - delete all associated information with said user
 
-# Auth Handler
+## Auth Handler
 - 'login'
   - **user login call point**
   - *takes data object as parameter {username, password, csrf_key}*
